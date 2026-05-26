@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Runtime data (user's local knowledge, not the tool itself)
+.claude/alib/global/
+.claude/alib/projects.json
+.claude/alib/search_index.json
+.claude/alib/vault.json
+
+# Editor
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alib"
+version = "1.8.1"
+description = "个人 AI 知识管理系统 - 本地知识沉淀与跨项目搜索"
+requires-python = ">=3.8"
+dependencies = ["click>=8.0.0"]
+
+[project.scripts]
+alib = "defic_mem.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["defic_mem*"]
